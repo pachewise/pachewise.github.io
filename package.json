@@ -30,6 +30,6 @@
   "packageManager": "yarn@4.12.0",
   "dependencies": {
     "@11ty/eleventy-fetch": "^6.0.1",
-    "sass": "^1.97.2"
+    "sass": "1.108.2"
   }
 }
