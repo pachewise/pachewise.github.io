@@ -23,11 +23,7 @@ const repos = await reposFn();
 const relevantOss = (language) =>
   reduceArray(
     repos
-      .filter(
-        (r) =>
-          typeof r.html_url === "string" &&
-          r.html_url.startsWith("https://github.com/"),
-      )
+      .filter((r) => typeof r.html_url === "string" && r.html_url.startsWith("https://github.com/"))
       .map((r) => ({ name: r.name, url: r.html_url, language: r.language })),
     (o) => o.language === language,
   );

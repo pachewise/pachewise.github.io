@@ -3,11 +3,11 @@ import * as path from "node:path";
 import { IdAttributePlugin } from "@11ty/eleventy";
 
 export default async function (eleventyConfig) {
-  eleventyConfig.addFilter("jsonScript",
-    (value) => JSON.stringify(value)
+  eleventyConfig.addFilter("jsonScript", (value) =>
+    JSON.stringify(value)
       .replace(/</g, "\\u003c")
       .replace(/>/g, "\\u003e")
-      .replace(/&/g, "\\u0026")
+      .replace(/&/g, "\\u0026"),
   );
   eleventyConfig.addTemplateFormats("scss");
   // Creates the extension for use
