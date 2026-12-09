@@ -2,39 +2,39 @@
   "name": "pachewise.github.io",
   "version": "1.0.0",
   "description": "Pacheco's personal page",
-  "main": "index.js",
-  "type": "module",
-  "engines": {
-    "yarn": ">=4.0.0",
-    "node": ">=23.0.0"
+  "homepage": "https://github.com/pachewise/pachewise.github.io#readme",
+  "bugs": {
+    "url": "https://github.com/pachewise/pachewise.github.io/issues"
   },
+  "license": "GPL-3.0-only",
+  "author": "José Pacheco",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pachewise/pachewise.github.io.git"
+  },
+  "type": "module",
+  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "clean": "rm -rf ./_site",
     "build": "yarn clean && eleventy",
     "start": "eleventy --serve --watch"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/pachewise/pachewise.github.io.git"
-  },
-  "author": "José Pacheco",
-  "license": "GPL-3.0-only",
-  "bugs": {
-    "url": "https://github.com/pachewise/pachewise.github.io/issues"
-  },
-  "homepage": "https://github.com/pachewise/pachewise.github.io#readme",
-  "devDependencies": {
-    "@11ty/eleventy": "^4.0.0-alpha.12"
-  },
-  "packageManager": "yarn@4.12.0",
   "dependencies": {
     "@11ty/eleventy-fetch": "^6.0.1",
     "sass": "1.108.2"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^4.0.0-alpha.12"
   },
   "resolutions": {
     "glob": "^14.0.1",
     "minimatch": "^11.0.12",
     "tar": "^8.1.5"
-  }
+  },
+  "engines": {
+    "node": ">=23.0.0",
+    "yarn": ">=4.0.0"
+  },
+  "packageManager": "yarn@4.12.0"
 }

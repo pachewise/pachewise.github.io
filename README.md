@@ -5,4 +5,3 @@ A static site generated using [Eleventy](https://www.11ty.dev). Code is licensed
 ## Credits
 
 Thanks to [Michael Engen](https://michaelengen.com/posts/my-eleventy-resume/) and [Max Böck](https://mxb.dev/blog/eleventy-resume-builder/) for their Eleventy Résumé templates.
-

@@ -20,19 +20,19 @@ jobs:
     permissions:
       contents: read
     steps:
-     - name: Git Checkout
-       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-       with:
+      - name: Git Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
           persist-credentials: false
-     - name: Setup Node and Yarn
-       uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-       with:
-         cache: yarn
-         node-version-file: package.json
-     - run: yarn install --immutable
-     - run: yarn build
-     - name: Upload artifact for deployment
-       uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - name: Setup Node and Yarn
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          cache: yarn
+          node-version-file: package.json
+      - run: yarn install --immutable
+      - run: yarn build
+      - name: Upload artifact for deployment
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
 
   deploy:
     name: Deploy

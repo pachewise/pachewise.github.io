@@ -1,11 +1,11 @@
 {
-    "name": "José Pacheco",
-    "email": "hi@josepache.co",
-    "status": "Promoting culture",
-    "avatar": "me.jpg",
-    "location": {
-        "city": "Brooklyn",
-        "region": "NY",
-        "countryCode": "US"
-    }
+  "name": "José Pacheco",
+  "email": "hi@josepache.co",
+  "status": "Promoting culture",
+  "avatar": "me.jpg",
+  "location": {
+    "city": "Brooklyn",
+    "region": "NY",
+    "countryCode": "US"
+  }
 }

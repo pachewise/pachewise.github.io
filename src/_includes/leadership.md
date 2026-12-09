@@ -1,19 +1,18 @@
-
 # Leadership
 
 I've been fortunate to hold several leadership roles in my career:
 
-* Sr. Engineer with direct reports
-* Engineering Manager with a team of 10 engineers
-* Sr. Director with multiple teams and managers
-* VP of Engineering at an early-stage startup with multiple teams
+- Sr. Engineer with direct reports
+- Engineering Manager with a team of 10 engineers
+- Sr. Director with multiple teams and managers
+- VP of Engineering at an early-stage startup with multiple teams
 
 All of these roles have been different, but with the same common traits:
 
-* B2B SaaS Startups
-* Full-stack teams
-* Work directly tied to revenue
-* Team is exposed to customers and to other functions (Product, Customer, Ops)
+- B2B SaaS Startups
+- Full-stack teams
+- Work directly tied to revenue
+- Team is exposed to customers and to other functions (Product, Customer, Ops)
 
 I thrive in early-stage startups turning chaos into order while creating or increasing
 revenue.
@@ -27,10 +26,11 @@ I've played key roles in building several systems, including the [Numerator Insi
 I always advocate for a reasonable amount of technical debt: too much or too little,
 and you miss deadlines (and revenue targets) because you haven't built the right for your customers.
 In that vein, I've championed (and contributed to):
-* A Python 2.7 to 3.6 migration (before containerization)
-* Migrating from Vertica to Snowflake as an analytical warehouse
-* Moving from AWS Cognito to Okta as a Single Sign-On solution
-* Switching from enzyme tests to react-testing-library
+
+- A Python 2.7 to 3.6 migration (before containerization)
+- Migrating from Vertica to Snowflake as an analytical warehouse
+- Moving from AWS Cognito to Okta as a Single Sign-On solution
+- Switching from enzyme tests to react-testing-library
 
 ## FOSS
 

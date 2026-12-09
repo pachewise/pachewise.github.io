@@ -1,5 +1,5 @@
 {% # Original Source: https://github.com/maxboeck/resume/blob/9c177fcb8abc315514e57e2701152871a529e2be/src/includes/meta.njk %}
-{% assign absolutePageUrl = "https://" | append: meta.url | append: page.url %}
+{% assign absolutePageUrl = meta.url | append: page.url %}
 {% assign pageTitle = me.name | append: " - " | append: resume.basics.label %}
 {% if me.location %}
     {% assign pageTitle = pageTitle | append: " in " | append: me.location.city %}
@@ -28,8 +28,7 @@
 <meta property="og:locale" content="{{ meta["og:locale"] }}">
 <meta name="twitter:card" content="summary">
 {% if me.avatar %}
-    {% assign avatarUrl = "/assets/images/" | append: me.avatar %}
-    <meta property="og:image" content="{{ "https://" | append: meta.url | append: avatarUrl | url }}">
+    <meta property="og:image" content="{{ meta.url | append: "/assets/images/" | append: me.avatar }}">
 {% endif %}
 
 {% # Favicon %}
@@ -39,22 +38,5 @@
 
 {% # JSON LD %}
 <script type="application/ld+json">
-        {
-                "name":"{{ me.name }}",
-                "description":"{{ resume.basics.label }}{% if me.location %} in {{ me.location.city }}{% endif %}",
-                "author": {
-                        "@type":"Person",
-                        "name":"{{ me.name }}"
-                },
-                "@type":"WebSite",
-                "url":"{{ meta.url }}",
-                "image":"{{ meta.url }}/assets/images/{{ me.avatar }}",
-                "headline":"{{ me.name }}",
-                "sameAs":[
-                        {% for social in media %}
-                                "{{ social.url }}"{% if forloop.last == false %},{% endif %}
-                        {% endfor %}
-                ],
-                "@context":"http://schema.org"
-        }
+        {{ structuredData | jsonScript }}
 </script>

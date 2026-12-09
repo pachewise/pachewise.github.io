@@ -36,6 +36,6 @@ layout: base
 <h1>Languages</h1>
 
 {% for language in languages %}
-  {% include "lang-blurb.html" %}
+{% include "lang-blurb.html" %}
 {% endfor %}
 </section>

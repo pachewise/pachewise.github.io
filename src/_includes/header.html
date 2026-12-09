@@ -7,16 +7,19 @@
   <div id="brand">
     <div id="logo">
       <h1 id="logotype"><a href="{{ site.baseurl }}">josé pacheco</a></h1>
-      <em>{{ me.status | default: resume.basics.label }}{% if work[0].endDate == null or work[0].endDate == "" %} <a href="{{ work[0].url }}">@{{ work[0].name }}</a>{% endif %}
-      in {{ me.location.city }}</em>
+      <em
+        >{{ me.status | default: resume.basics.label }}{% if work[0].endDate == null or
+        work[0].endDate == "" %} <a href="{{ work[0].url }}">@{{ work[0].name }}</a>{% endif %} in
+        {{ me.location.city }}</em
+      >
     </div>
     <address id="contact">
-        {% for contact in media %}
-          <a href="{{ contact.url }}"
-             id="{{ contact.network }}"
-             title="{{ contact.name | capitalize }}">{{ contact.network }}</a>
-        {% endfor %}
-          <a href="mailto:{{ site.email }}" id="mail" title="e-mail">{{ site.email }}</a>
+      {% for contact in media %}
+      <a href="{{ contact.url }}" id="{{ contact.network }}" title="{{ contact.name | capitalize }}"
+        >{{ contact.network }}</a
+      >
+      {% endfor %}
+      <a href="mailto:{{ site.email }}" id="mail" title="e-mail">{{ site.email }}</a>
     </address>
   </div>
 </header>
