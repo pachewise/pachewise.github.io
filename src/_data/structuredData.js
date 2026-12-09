@@ -7,7 +7,7 @@ const location = me.location ? ` in ${me.location.city}` : "";
 
 export default {
     "@context": "https://schema.org",
-    "@type": "Website",
+    "@type": "WebSite",
     "name": me.name,
     "headline": me.name,
     "description": `${resume.basics.label}${location}`,

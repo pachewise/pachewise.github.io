@@ -25,10 +25,12 @@ layout: base
 </nav>
 
 <section>
+
 {% include "about.md" | markdownify %}
 </section>
 
 <section>
+
 {% include "leadership.md" | markdownify %}
 </section>
 
