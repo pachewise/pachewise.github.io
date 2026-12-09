@@ -8,6 +8,7 @@ _site
 
 # js / eleventy
 node_modules/
+.cache/
 
 # yarn
 .yarn/*

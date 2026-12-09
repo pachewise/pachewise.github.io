@@ -1,8 +1,4 @@
 name: Build Site with Eleventy
-permissions:
-  contents: read
-  pages: write
-  id-token: write
 on:
   push:
     branches:
@@ -11,10 +7,18 @@ on:
       - README.md
       - LICENSE
 
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  build-deploy:
+  build:
     name: Build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
      - name: Git Checkout
        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -29,5 +33,18 @@ jobs:
      - run: yarn build
      - name: Upload artifact for deployment
        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
-     - name: Deploy to GitHub Pages
-       uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
