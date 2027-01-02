@@ -28,9 +28,9 @@
     "@11ty/eleventy": "^4.0.0-alpha.12"
   },
   "resolutions": {
-    "glob": "^14.0.1",
+    "glob": "^15.0.14",
     "minimatch": "^11.0.31",
-    "tar": "^8.1.5"
+    "tar": "^8.2.2"
   },
   "engines": {
     "node": ">=23.0.0",
